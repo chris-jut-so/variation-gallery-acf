@@ -1,0 +1,18 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+.env
+
+# Node / Composer
+node_modules/
+vendor/
+
+# Build artifacts / maps
+*.map
+
+# Misc
+*.tmp
+*.swp
